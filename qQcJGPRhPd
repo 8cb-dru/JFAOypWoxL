@@ -1,0 +1,15 @@
+```python
+import random
+
+def random_number():
+    return random.randint(1, 100)
+
+numbers = [random_number() for _ in range(10)]
+print(numbers)
+
+chosen_number = random.choice(numbers)
+print(f"The chosen number is: {chosen_number}")
+
+sorted_numbers = sorted(numbers)
+print(sorted_numbers)
+```
